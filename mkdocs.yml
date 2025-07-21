@@ -1,27 +1,34 @@
-site_name: SCoRe user documentation
-repo_url: https://github.com/NBISweden/SCoRe_user_doc
+site_name: 'Doing Open Science Collaboratively' course
+repo_url: https://github.com/richelbilderbeek/doing_open_science_collaboratively_course
 edit_uri: blob/main/docs/
 
 nav:
   - Start: index.md
-  - Resources:
-    - Overview: resources.md
-    - Compute: compute.md
-    - Courses: courses.md
-    - Efficient compute: efficiency.md
-    - Other: other.md
-    - Storage: storage.md
-    - Website: website.md
-  - Contributing: CONTRIBUTING.md
+  - Learning outcomes: learning_outcomes.md
+  - Prerequisites: prereqs/README.md
+  - Course dates: course_dates.md
+  - Schedule: schedule.md
+  - Stuff:
+    - Overview: sessions/introduction_getting_it_to_run.md
+  - Misc:
+    - Code of conduct: CODE_OF_CONDUCT.md
+    - Contributing: CONTRIBUTING.md
+    - Communication: communication/README.md
+    - Data: data/README.md
+    - Deploy locally: deploy_locally.md
+    - Evaluation: evaluation.md
+    - Evaluations:  evaluations/README.md
+    - Frequently asked questions: faq.md
+    - Lesson plans: lesson_plans/README.md
+    - Reflections: reflections/README.md
   - Contact us: contact_us.md
 
 theme:
   name: material
-  greetings: Welcome to the SCoRe user documentation
+  greetings: Welcome to the 'Doing Open Science Collaboratively' course
   font:
     text: Lato
     code: JetBrains Mono
-  logo: logo/score_logo_410x233.png
 
   palette:
     primary: black

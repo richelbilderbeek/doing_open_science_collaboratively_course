@@ -2,42 +2,44 @@
 
 Thanks for considering to contribute and reading this!
 
-Here we discuss how to contribute:
+Here we discuss how to contribute
 
 - [Spoken text](#spoken-text), e.g. ideas, feedback, messages, etc.
   and are written in English.
 - [Code](#code), e.g. textual changes where the text is formatted in Markdown
-
-## Improvements to the Courses page
-
-[The Courses page](https://nbisweden.github.io/SCoRe_user_doc/courses/)
-scrapes the websites of course providers,
-using [the `scoreto` R package](https://github.com/richelbilderbeek/scoreto).
-However, not all course providers give information about their
-courses in a machine-friendly way. This can cause courses to not be picked
-or, or be displayed incorrectly.
-
-Things that will be fixed are:
-
-- A course is not picked up from a provider's site
-
-Things that will not be fixed are:
-
-- A course URL, as copied from a provider's site, is broken.
 
 ## Spoken text
 
 Spoken text are ideas, feedback, messages, etc. and are written in English.
 
 For ideas or feedback, create an
-[issue](https://github.com/NBISweden/SCoRe_user_doc/issues).
-These issues will be discussed in a meeting and/or below that issue.
+[Issue](https://github.com/UPPMAX/naiss_intro_python/issues).
+These Issues will be discussed in a meeting and/or below that Issue.
 
-Ideas that our site's visitors find the computational resources they need
-is likely to be accepted.
-
+Ideas that improve the experience of our learners
+will likely be accepted.
 
 ## Code
 
-We welcome any contribution that
-helps our site's visitors find the computational resources they need.
+We welcome any contribution that:
+
+- improves the experience of our learners
+- follow all standards set by the continuous integration tools
+  (e.g. use 4 spaces for indentation)
+
+As an UPPMAX contributor, one can contribute by:
+
+1. Clone this repository
+1. Add a branch
+1. Work on your branch
+1. When done, create a Pull Request from your branch to `main`
+1. If the change is accepted after review it will be merged into the main branch
+1. Your branch will be deleted after merging
+
+As an external contributor, one can contribute by:
+
+1. Fork this repository
+1. Modify your Fork
+1. When done, creating a Pull Request from your Fork to this repository,
+   merging to the `main` branch is fine :-)
+1. If the change is accepted after review it will be merged into the main branch
