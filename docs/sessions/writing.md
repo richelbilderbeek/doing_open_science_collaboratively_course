@@ -11,6 +11,7 @@
 !!!- info "Non-goals"
 
     - Learners will use these tools forever
+    - Become better at writing a scientific paper
 
 ???- question "For teachers"
 
@@ -38,9 +39,44 @@
 ...
 
 
+???- question "Why write collaboratively?"
+
+    Because it is the goal of this course: to be able to do all phases
+    of writing a registered report collaboratively.
+
+    Additionally, it helps prepare to write computer code collaboratively,
+    as we'll be using the same tools to do so. With text however,
+    the problems that occur are more intuitive to solve.
+    
+    Although it is not a course goal to improve our writing,
+    there is strong support for collaborative writing
+    improves writing in general (`[Troia and Olinghouse, 2013]`,
+    table 1, 'Peer Collaboration').
+
+???- question "Why show an example registered report?"
+
+    We will show an example registered report.
+
+    Although it is not a course goal to improve our writing,
+    there is strong support for showing an example text
+    improves writing in general (`[Troia and Olinghouse, 2013]`,
+    table 1, 'Utilizing Text Models').
+
+    However, we do feel it helps speed up writing a pregistration yourself.
+
+???- question "Why do we write in multiple phaes?"
+
+
+- there is strong support for using multiple phases (e.g. writing a draft version)
+  to improve writing (`[Troia and Olinghouse, 2013]`, table 1, 'Teaching Prewriting/Planning/Drafting').
 
 As we'll be writing collaboratively,
 `[Frassl et al., 2018, rule 6]` recommends to use Google Docs or Overleaf.
+
+- Utilizing Text Models: Students read and analyze
+  examples of one or more texts in order to
+  recognize and emulate the patterns or forms in
+  these examples in their own writing.
 
 
 
@@ -70,7 +106,11 @@ Recommendations from `[Graham and Harris, 2018]`:
 
 Recommendations from `[Troia and Olinghouse, 2013]`:
 
-- TODO
+- Utilizing Text Models: Students read and analyze
+  examples of one or more texts in order to
+  recognize and emulate the patterns or forms in
+  these examples in their own writing.
+
 
 ## References
 
@@ -87,3 +127,4 @@ Recommendations from `[Troia and Olinghouse, 2013]`:
   Troia, Gary A., and Natalie G. Olinghouse.
   "The Common Core State Standards and evidence-based educational practices:
   The case of writing." School Psychology Review 42.3 (2013): 343-357.
+  [Site](https://www.tandfonline.com/doi/abs/10.1080/02796015.2013.12087478)
