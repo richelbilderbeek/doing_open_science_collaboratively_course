@@ -8,8 +8,8 @@ nav:
   - Prerequisites: prereqs/README.md
   - Course dates: course_dates.md
   - Schedule: schedule.md
-  - Stuff:
-    - Overview: sessions/introduction_getting_it_to_run.md
+  - Sessions:
+    - Writing: sessions/writing.md
   - Misc:
     - Code of conduct: CODE_OF_CONDUCT.md
     - Contributing: CONTRIBUTING.md
