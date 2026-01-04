@@ -79,7 +79,6 @@ As we'll be writing collaboratively,
   these examples in their own writing.
 
 
-
 ## Exercises
 
 ...

@@ -39,7 +39,7 @@
 ## Analysis, pre and post
 
 - [analyse_pre_post.R](analyse_pre_post.R)
-- [stats.md](stats.md)
+- [stats.txt](stats.txt)
 
 ![All confidences](all_confidences_pre_post.png)
 
